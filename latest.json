@@ -1,10 +1,10 @@
 {
-    "version":  "1.17.11",
-    "versionCode":  48,
-    "apkUrl":  "https://github.com/amit222221/chess4u-updates/releases/download/v1.17.11/chess4u-v1.17.11.apk",
-    "sha256":  "a9c05516388941d6c2d24a38b8e97180b77a159ddccad51d987721d9a42e0a95",
+    "version":  "1.17.12",
+    "versionCode":  49,
+    "apkUrl":  "https://github.com/amit222221/chess4u-updates/releases/download/v1.17.12/chess4u-v1.17.12.apk",
+    "sha256":  "2e8cb7562d158def61135b49f61b60c775b83bc730b74d969d2d357c52c0b6ce",
     "changelog":  [
-                      "New mode: AUTO TAP - drag the circle, tap START, choose 0.1 / 0.3 / 0.5 seconds between taps (Chess.com only, needs the BLIND TOUCH Accessibility switch)"
+                      "AUTO TAP now works in any app on the phone (a plain auto-clicker)"
                   ],
     "minimumSupportedVersion":  1,
     "releaseDate":  "2026-11-30"
